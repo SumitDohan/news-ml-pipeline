@@ -17,7 +17,7 @@ class News(BaseModel):
 
 @app.get("/")
 def home():
-    return {"status": "API Running"}
+    return {"status": "Sumit API Running"}
 
 
 @app.post("/predict")
